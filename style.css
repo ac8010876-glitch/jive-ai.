@@ -83,6 +83,22 @@ button {
   border-radius: 22px;
 }
 
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.premium {
+  border: 1px solid #7761d8;
+  border-radius: 22px;
+  color: #dcd4ff;
+  padding: 10px 14px;
+  text-decoration: none;
+  background: #251d48;
+  font-size: 12px;
+}
+
 .welcome {
   text-align: center;
   margin: auto auto 26px;
